@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Time Tracking Dashboard</title>
+</head>
+<body>
+    <main class="dashboard-container">
+        <section class="profile-card">
+            <div class="profile-header">
+                <img src="./images/image-jeremy.png" alt="Jeremy Robson" class="profile-img">
+                <div class="profile-title">
+                    <p>Report for</p>
+                    <h1>Jeremy Robson</h1>
+                </div>
+            </div>
+            <nav class="time-filters">
+                <button class="filter-btn" data-timeframe="daily">Daily</button>
+                <button class="filter-btn active" data-timeframe="weekly">Weekly</button>
+                <button class="filter-btn" data-timeframe="monthly">Monthly</button>
+            </nav>
+        </section>
+
+        <article class="activity-card work">
+            <div class="card-bg"><img src="./images/icon-work.svg" alt=""></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span>Work</span>
+                    <img src="./images/icon-ellipsis.svg" alt="options">
+                </div>
+                <div class="card-stats">
+                    <h2 class="current">32hrs</h2>
+                    <p class="previous">Last Week - 36hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="activity-card play">
+            <div class="card-bg"><img src="./images/icon-play.svg" alt=""></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span>Play</span>
+                    <img src="./images/icon-ellipsis.svg" alt="options">
+                </div>
+                <div class="card-stats">
+                    <h2 class="current">10hrs</h2>
+                    <p class="previous">Last Week - 8hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="activity-card study">
+            <div class="card-bg"><img src="./images/icon-study.svg" alt=""></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span>Study</span>
+                    <img src="./images/icon-ellipsis.svg" alt="options">
+                </div>
+                <div class="card-stats">
+                    <h2 class="current">4hrs</h2>
+                    <p class="previous">Last Week - 7hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="activity-card exercise">
+            <div class="card-bg"><img src="./images/icon-exercise.svg" alt=""></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span>Exercise</span>
+                    <img src="./images/icon-ellipsis.svg" alt="options">
+                </div>
+                <div class="card-stats">
+                    <h2 class="current">4hrs</h2>
+                    <p class="previous">Last Week - 5hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="activity-card social">
+            <div class="card-bg"><img src="./images/icon-social.svg" alt=""></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span>Social</span>
+                    <img src="./images/icon-ellipsis.svg" alt="options">
+                </div>
+                <div class="card-stats">
+                    <h2 class="current">5hrs</h2>
+                    <p class="previous">Last Week - 10hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="activity-card self-care">
+            <div class="card-bg"><img src="./images/icon-self-care.svg" alt=""></div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span>Self Care</span>
+                    <img src="./images/icon-ellipsis.svg" alt="options">
+                </div>
+                <div class="card-stats">
+                    <h2 class="current">2hrs</h2>
+                    <p class="previous">Last Week - 2hrs</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
